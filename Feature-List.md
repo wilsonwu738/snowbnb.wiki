@@ -13,13 +13,13 @@ Snowbnb, an airbnb clone, is a travel reservation application that allows to sea
 * Logged-in users can create, update, and delete listings
 * Users can view listings
 
-## 4. Reservations (02/10, 2 days)
+## 4. Reservations(CRUD) (02/10, 2 days)
 * Logged-in users can make reservations and cancel reservations
 
 ## 5. Locations (02/14, 2 days)
 * Users can filter listings by location
 
-## 6 Reviews (02/16, 1.5 days)
+## 6 Reviews(CURD) (02/16, 1.5 days)
 * Logged-in users can write and edit reviews
 * Users can see reviews other people make
 
