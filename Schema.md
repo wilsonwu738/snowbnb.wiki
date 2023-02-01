@@ -1,4 +1,7 @@
-# `users`
+# Postgres Database Schema
+
+
+## `users`
 
 | column name       |data type  | details                   |
 |-------------------|-----------|---------------------------|
@@ -17,7 +20,7 @@
 * `has_many_reviews`
 
 
-# `listings`
+## `listings`
 
 | column name    | data type | details                        |
 |----------------|-----------|--------------------------------|
@@ -33,7 +36,7 @@
 * `belongs_to owner`
 
 
-# `reservations`
+## `reservations`
 
 | column name   | data type  | details                        |
 |---------------|------------|--------------------------------|
@@ -47,7 +50,7 @@
 * `belongs_to reservee`
 
 
-# `reviews`
+## `reviews`
 
 | column name   | data type  | details                        |
 |---------------|------------|--------------------------------|
