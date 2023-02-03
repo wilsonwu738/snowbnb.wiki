@@ -1,6 +1,5 @@
-List
-
-Snowbnb, an airbnb clone, is a travel reservation application that allows to search all the great location for ski trips. 
+# Feature List
+Snowbnb, an airbnb clone, is a travel reservation application that allows users to search all the great locations for ski trips. 
 
 ## 1. Hosting (02/03/2023)
 
