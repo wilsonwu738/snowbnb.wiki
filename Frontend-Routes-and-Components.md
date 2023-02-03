@@ -15,8 +15,15 @@
   - `ReservationUpdateForm`
 - `/listings/new`
   - `ListingCreateForm`
-- `listings/edit/:listingId`
+- `/listings/edit/:listingId`
   - `ListingUpdateForm`
+- `/listings/:listingId`
+  - `ListingShow`
+- `/listings/index`
+  - `ListingsIndex`
+- `/listings/:listingId/reviews`
+  - `ListingReview`
+
 
 
 
